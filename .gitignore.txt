@@ -1,0 +1,43 @@
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+screenshots/
+
+# Extent Reports
+reports/
+
+# TestNG Reports
+test-output/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+
+# Jenkins
+.jenkins/
+
+# Selenium Drivers
+*.exe
+
+# Compiled Files
+*.class

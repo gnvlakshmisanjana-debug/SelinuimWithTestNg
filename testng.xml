@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite">
+
+    <listeners>
+        <listener class-name="com.qentelli.MavenDemo.listeners.TestListener"/>
+    </listeners>
+
+    <test name="SauceDemoTests">
+
+        <classes>
+
+            <class name="com.qentelli.MavenDemo.tests.LoginTest"/>
+
+            <class name="com.qentelli.MavenDemo.tests.ProductTest"/>
+
+            <class name="com.qentelli.MavenDemo.tests.CartTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

@@ -1,0 +1,30 @@
+package com.qentelli.MavenDemo.utils;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class ConfigReader {
+
+    Properties properties;
+
+    public ConfigReader() {
+
+        try {
+
+            FileInputStream file = new FileInputStream("src/main/resources/config.properties");
+
+            properties = new Properties();
+
+            properties.load(file);
+
+        } catch (Exception e) {
+
+            e.printStackTrace();
+        }
+    }
+
+    public String getProperty(String key) {
+
+        return properties.getProperty(key);
+    }
+}
